@@ -38,6 +38,7 @@ themselves (see this project's test scripts) rather than relying on
 implicit behavior baked into `main.py`.
 """
 
+import utils.session
 from contextlib import asynccontextmanager
 
 from fastapi import FastAPI
